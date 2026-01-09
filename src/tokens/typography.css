@@ -1,0 +1,45 @@
+/**
+ * Cogna Labs Design System - Typography Tokens
+ *
+ * Tipografia baseada no Figma do time de Design.
+ * Font families: Golos Text (body) e Barlow (display)
+ * NOTA: A fonte é importada via link no HTML ou no arquivo principal
+ */
+
+@theme inline {
+  /* ===== FONT FAMILY ===== */
+  --font-family-1: "Golos Text", ui-sans-serif, system-ui, sans-serif;
+  --font-family-2: "Barlow", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-family-1);
+  --font-display: var(--font-family-2);
+
+  /* ===== FONT SIZE ===== */
+  --font-size-xs: 0.75rem;      /* 12px */
+  --font-size-xs2: 0.875rem;    /* 14px */
+  --font-size-xs3: 1rem;        /* 16px - Corpo de texto */
+  --font-size-sm: 1.25rem;      /* 20px */
+  --font-size-md: 1.5rem;       /* 24px */
+  --font-size-lg: 2rem;         /* 32px */
+  --font-size-xl: 2.5rem;       /* 40px */
+  --font-size-xl2: 3rem;        /* 48px */
+  --font-size-xl3: 4rem;        /* 64px */
+  --font-size-ul1: 4.5rem;      /* 72px */
+  --font-size-ul2: 5rem;        /* 80px */
+  --font-size-ul3: 6rem;        /* 96px */
+  --font-size-ul4: 7rem;        /* 112px */
+
+  /* ===== LINE HEIGHT ===== */
+  --line-height-xs: 110%;
+  --line-height-sm: 120%;
+  --line-height-md: 140%;
+  --line-height-lg: 148%;
+  --line-height-xl: 160%;
+
+  /* ===== FONT WEIGHT ===== */
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-black: 900;
+}

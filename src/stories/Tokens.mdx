@@ -1,0 +1,113 @@
+# Design Tokens
+
+Os tokens são os valores fundamentais do Design System Cogna Labs. Eles garantem consistência visual em todos os produtos.
+
+## Como usar
+
+Importe o arquivo de tokens no seu projeto:
+
+```css
+@import '@cogna-labs/ds/tokens/index.css';
+```
+
+Ou copie os arquivos individuais:
+- `colors.css` - Paleta de cores
+- `typography.css` - Tipografia
+- `spacing.css` - Espaçamento e bordas
+
+---
+
+## Cores
+
+### Primary (Purple)
+Cor principal da marca, usada para elementos de destaque e ações primárias.
+
+| Token | Valor | Uso |
+|-------|-------|-----|
+| `--color-primary-50` | #f5f3ff | Backgrounds sutis |
+| `--color-primary-100` | #ede9fe | Hover states |
+| `--color-primary-500` | #8b5cf6 | Cor principal |
+| `--color-primary-600` | #7c3aed | CTAs e botões |
+| `--color-primary-700` | #6d28d9 | Active states |
+
+### Neutral (Gray)
+Cores neutras para textos, backgrounds e bordas.
+
+| Token | Valor | Uso |
+|-------|-------|-----|
+| `--color-neutral-50` | #fafafa | Background claro |
+| `--color-neutral-200` | #e4e4e7 | Bordas light |
+| `--color-neutral-500` | #71717a | Texto secundário |
+| `--color-neutral-800` | #27272a | Bordas dark |
+| `--color-neutral-900` | #18181b | Texto principal |
+| `--color-neutral-950` | #09090b | Background escuro |
+
+### Feedback
+
+| Categoria | Token | Valor |
+|-----------|-------|-------|
+| Error | `--color-error-500` | #ef4444 |
+| Success | `--color-success-500` | #22c55e |
+| Warning | `--color-warning-500` | #f59e0b |
+| Info | `--color-info-500` | #06b6d4 |
+
+---
+
+## Tipografia
+
+### Font Families
+
+| Token | Valor | Uso |
+|-------|-------|-----|
+| `--font-family-1` | Golos Text | Corpo de texto |
+| `--font-family-2` | Barlow | Títulos e destaques |
+
+### Font Sizes
+
+| Token | Valor | Uso |
+|-------|-------|-----|
+| `--font-size-xs` | 12px | Labels, captions |
+| `--font-size-xs2` | 14px | Texto secundário |
+| `--font-size-xs3` | 16px | Corpo de texto (padrão) |
+| `--font-size-sm` | 20px | Subtítulos |
+| `--font-size-md` | 24px | Títulos de seção |
+| `--font-size-lg` | 32px | Títulos de página |
+| `--font-size-xl` | 40px | Headlines |
+
+### Font Weights
+
+| Token | Valor |
+|-------|-------|
+| `--font-weight-light` | 300 |
+| `--font-weight-regular` | 400 |
+| `--font-weight-medium` | 500 |
+| `--font-weight-semibold` | 600 |
+| `--font-weight-bold` | 700 |
+| `--font-weight-black` | 900 |
+
+---
+
+## Espaçamento
+
+| Token | Valor |
+|-------|-------|
+| `--spacing-1` | 4px |
+| `--spacing-2` | 8px |
+| `--spacing-3` | 12px |
+| `--spacing-4` | 16px |
+| `--spacing-6` | 24px |
+| `--spacing-8` | 32px |
+| `--spacing-12` | 48px |
+| `--spacing-16` | 64px |
+
+---
+
+## Border Radius
+
+| Token | Valor |
+|-------|-------|
+| `--radius-sm` | 8px |
+| `--radius-md` | 10px |
+| `--radius-lg` | 12px |
+| `--radius-xl` | 16px |
+| `--radius-full` | 9999px |
